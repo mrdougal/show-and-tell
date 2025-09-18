@@ -20,6 +20,11 @@
       *:invalid {
         color: rebeccapurple;
       }
+
+      label:has(+ input:required)::after {
+        content: " *";
+        color: red;
+      }
     </style>
   </head>
   <body>
